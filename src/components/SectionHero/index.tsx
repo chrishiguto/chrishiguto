@@ -11,9 +11,19 @@ const SectionHero = () => (
           I&apos;m a front-end developer, developing applications using React
           and React Native.
         </Text>
-        <Text className="mt-2">
-          Currently learning Rust and challenging myself to develop awesome pet
-          projects!
+        <Text>
+          Currently learning <strong className="text-rust">Rust</strong> and
+          challenging myself to develop awesome projects!
+        </Text>
+      </div>
+      <div className="mt-8">
+        <Text>
+          During my journey I worked in several cool projects and I was able to
+          delivery great results.
+        </Text>
+        <Text>
+          During my journey I worked in several cool projects and I was able to
+          delivery great results. Please do sodaisj aksjd kajsdao
         </Text>
       </div>
     </Container>

@@ -11,7 +11,7 @@ const SectionTimeline = () => {
     target: targetRef
   })
 
-  const x = useTransform(scrollYProgress, [0, 1], ['0', '-150%'])
+  const x = useTransform(scrollYProgress, [0, 1], ['0', '-200%'])
 
   return (
     <section
@@ -25,7 +25,7 @@ const SectionTimeline = () => {
           corrupti autem voluptatibus velit aliquid libero nulla eaque nesciunt
           perferendis.
         </Text>
-        <section className="sticky top-0 flex h-screen -mt-8 items-center overflow-hidden space-x-32 w-min">
+        <section className="sticky top-0 flex h-screen -mt-8 items-center overflow-hidden space-x-64 w-min">
           <motion.div
             style={{ x }}
             className="flex flex-col border rounded-md p-10 h-[450px] w-[450px]"
@@ -41,11 +41,14 @@ const SectionTimeline = () => {
                 React and React Native.
               </Text>
             </div>
+            <div className="absolute left-full w-64 p-8">
+              <div className=" h-1 w-full border-b border-gray-700 border-dashed" />
+            </div>
           </motion.div>
 
           <motion.div
             style={{ x }}
-            className="flex flex-col border p-10  h-[450px] w-[450px]"
+            className="flex flex-col border p-10 bg-gray-200  h-[450px] w-[450px]"
           >
             <Heading size="xlarge">Concepta Technologies</Heading>
             <div className="mt-4">

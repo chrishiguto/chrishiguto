@@ -2,10 +2,9 @@ import 'styles/global.css'
 
 import { AppProps } from 'next/app'
 import { Karla } from 'next/font/google'
-import { useEffect } from 'react';
+import { useEffect } from 'react'
 
-
-const karla = Karla({ subsets: ['latin'] });
+const karla = Karla({ subsets: ['latin'] })
 
 function App({ Component, pageProps }: AppProps) {
   useEffect(() => {

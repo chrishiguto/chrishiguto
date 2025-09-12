@@ -28,6 +28,7 @@ module.exports = {
         header: 'rgba(255, 255, 255, 0.4)',
         primary: '#6DDCCF',
         secondary: '#161D6F',
+        rust: '#B7410E',
         darkMode: {
           neutral: '#333A44',
           neutral5: '#3D444D',
