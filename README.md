@@ -1,6 +1,6 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Hello, I'm Christiano!
 
-💻 Frontend Developer at [Concepta Technologies](https://www.conceptatech.com/) <br>
+💻 Frontend Developer at [Oden Technologies](https://oden.io) <br>
 🏡 Brazilian, Based in São Paulo, Brasil.
 
 ### About me
@@ -10,5 +10,4 @@
 
 ### You can find me on
 
-📘 [LinkedIn](https://www.linkedin.com/in/christiano-higuto-876911198/) <br>
-⚛️ [My site](https://chrishiguto.vercel.app) <br>
+📘 [LinkedIn](https://www.linkedin.com/in/chrishiguto/) <br>
